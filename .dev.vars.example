@@ -1,0 +1,3 @@
+CF_ACCESS_TEAM_DOMAIN=your-team.cloudflareaccess.com
+CF_ACCESS_AUD=your-access-application-audience
+GAME_ASSET_BASE_URL=https://games.example.com
